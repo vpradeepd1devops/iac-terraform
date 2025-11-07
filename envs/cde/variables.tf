@@ -1,10 +1,10 @@
 variable "subscription_id" { type = string }
-variable "tenant_id"       { type = string }
-variable "location"        { type = string }
-variable "name_prefix"     { type = string }
+variable "tenant_id" { type = string }
+variable "location" { type = string }
+variable "name_prefix" { type = string }
 
 variable "vnet_address_space" {
-  type = list(string)
+  type    = list(string)
   default = ["10.10.0.0/16"]
 }
 
@@ -17,7 +17,7 @@ variable "subnets" {
   }
 }
 
-variable "sql_admin_login"    { type = string }
+variable "sql_admin_login" { type = string }
 variable "sql_admin_password" { type = string }
 
 variable "allowed_ip_cidrs" {

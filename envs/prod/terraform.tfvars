@@ -4,6 +4,5 @@ location        = "centralus"
 name_prefix     = "prod"
 
 sql_admin_login    = "sqladmin"
-sql_admin_password = "Terraform@prod1234"
 
 allowed_ip_cidrs = [] #for tighter security, allowed_ip_cidrs = ["49.205.12.33/32"]
